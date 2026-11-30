@@ -1,142 +1,28 @@
-<!-- ══════════════════════════════════════════════════════════════
-     PROFILE README — aryautkarsh7/aryautkarsh7
+     <!-- DESIGN SYSTEM (keep every section consistent with this) ─────────────────────────────────────────────────────── Accent : #DB2777 (pink-600), used for ONE thing per section Neutrals : GitHub's own text colours, so light + dark mode just work Type : JetBrains Mono for the tagline only, everything else native Rhythm : one H2 per section, one <br> between sections, centered Rules : no banners, no emoji clutter, flat badges, no solid backgrounds If an image looks broken, change v=1 to v=2 in its URL and commit. GitHub caches failed images. --> <div align="center"> <h1>Arya Utkarsh</h1>
 
-     Agar koi image kabhi broken dikhe:
-     URL ke end mein &v=1 ko &v=2 kar do aur commit kar do.
-     GitHub purani failed image ko cache kar leta hai.
-     ══════════════════════════════════════════════════════════════ -->
-
-<!-- ─────────────────────────── HEADER ─────────────────────────── -->
-
-<img alt="Arya Utkarsh — Developer, Designer, Problem Solver" width="100%"
-  src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:DB2777,100:F472B6&text=ARYA%20UTKARSH&fontColor=ffffff&fontSize=56&fontAlignY=38&desc=Developer%20%7C%20Designer%20%7C%20Problem%20Solver&descAlignY=58&descSize=16&animation=fadeIn&v=1">
+<img alt="Developer, Designer, Problem Solver" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1500&color=DB2777&center=true&vCenter=true&width=520&height=32&lines=Developer+%C2%B7+Designer+%C2%B7+Problem+Solver;Turning+ideas+into+clean+digital+experiences&v=1">
 
 <br>
 
-<!-- ──────────────────────────── HERO ──────────────────────────── -->
+<a href="https://aryaux-portfolio.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-DB2777?style=flat-square&logo=vercel&logoColor=white"></a> <a href="mailto:aryautkarsh21@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-DB2777?style=flat-square&logo=gmail&logoColor=white"></a> <a href="https://github.com/aryautkarsh7?tab=followers"><img alt="Followers" src="https://img.shields.io/github/followers/aryautkarsh7?style=flat-square&label=Followers&labelColor=gray&color=DB2777"></a>
 
-<div align="center">
+</div> <br>
+About
 
-# Hey there, I'm Arya Utkarsh 👋
+I build software and design the experience around it. I care most about interfaces that feel simple, and I learn best by shipping real projects.
 
-<img alt="Developer, Designer, Problem Solver — building ideas into digital experiences" 
-  src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=EC4899&center=true&vCenter=true&width=620&height=45&lines=Developer+%7C+Designer+%7C+Problem+Solver;Building+ideas+into+digital+experiences;Exploring+AI%2C+Web+%26+Software+Development;Code.+Create.+Learn.+Repeat.&v=1">
-
-<br><br>
-
-<!-- ─────────────────────────── BADGES ─────────────────────────── -->
-
-<img alt="GitHub followers" src="https://img.shields.io/github/followers/aryautkarsh7?style=for-the-badge&logo=github&logoColor=white&label=FOLLOWERS&labelColor=0A241B&color=DB2777">
-&nbsp;
-<img alt="Total GitHub stars" src="https://img.shields.io/github/stars/aryautkarsh7?style=for-the-badge&logo=github&logoColor=white&label=STARS&labelColor=0A241B&color=EC4899">
-&nbsp;
-<img alt="Profile views counter" src="https://komarev.com/ghpvc/?username=aryautkarsh7&style=for-the-badge&label=PROFILE+VIEWS&color=F472B6">
-
-</div>
-
+Focus: web development, UI/UX and product design
+Exploring: AI and emerging technologies
+Belief: good design is a feature, not a coat of paint
 <br>
-
-<!-- ────────────────────────── ABOUT ME ────────────────────────── -->
-
-<div align="center">
-
-## 💫 About Me
-
-<table width="100%">
-  <tr>
-    <td width="65%" valign="middle">
-      <p align="left">
-        I am a developer who enjoys turning ideas into clean, useful and
-        visually engaging digital experiences.
-      </p>
-      <ul align="left">
-        <li>🧠 Focused on <b>Software &amp; Web Development</b></li>
-        <li>🎨 Deeply interested in <b>UI/UX and product design</b></li>
-        <li>🤖 Exploring <b>AI and emerging technologies</b></li>
-        <li>🧩 I learn best by <b>building real projects</b></li>
-        <li>⚡ Good design is a feature, not a coat of paint</li>
-      </ul>
-    </td>
-    <td width="35%" align="center" valign="middle">
-      <img alt="Arya Utkarsh GitHub avatar" width="185" src="https://github.com/aryautkarsh7.png">
-    </td>
-  </tr>
-</table>
-
-</div>
-
-<br>
-
-<!-- ───────────────────────── TECH STACK ───────────────────────── -->
-
-<div align="center">
-
-## 🛠️ Tech Stack
-
-**Languages**
-
-<img alt="Java, Python, C++, C, JavaScript, HTML, CSS" src="https://skillicons.dev/icons?i=java,python,cpp,c,js,html,css&theme=dark">
-
-<br><br>
-
-**Frameworks &amp; Development**
-
-<img alt="React, Next.js, Node.js, Express, TypeScript" src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,ts&theme=dark">
-
-<br><br>
-
-**Database · Cloud · Tools**
-
-<img alt="MongoDB, MySQL, Docker, AWS, Git, GitHub, VS Code, Figma" src="https://skillicons.dev/icons?i=mongodb,mysql,docker,aws,git,github,vscode,figma&theme=dark">
-
-</div>
-
-<br>
-
-
-<br>
-
-<!-- ─────────────────────── CONTRIBUTION SNAKE ──────────────────── -->
-<!--
-  Ye images .github/workflows/snake.yml se banti hain.
-  Jab tak woh workflow ek baar chal nahi jata, yahan broken icon aayega.
-  Actions tab → "Generate Snake" → Run workflow.
--->
-
-
-<br>
-
-<!-- ─────────────────────── FEATURED PROJECTS ──────────────────── -->
-
-<div align="center">
-
-## 📌 Featured Projects
-
-<!--
-  PROJECT CARD ADD KARNE KA TARIKA:
-  Neeche wala <a> block copy karo, REPO_NAME ki jagah apni repo ka
-  exact naam daalo (capital/small letters matter karte hain).
-  Commit karne se PEHLE src URL ko browser mein khol ke check kar lena.
-
-  <a href="https://github.com/aryautkarsh7/REPO_NAME">
-    <img alt="REPO_NAME repository" height="120"
-      src="https://github-readme-stats.vercel.app/api/pin/?username=aryautkarsh7&repo=REPO_NAME&hide_border=true&bg_color=0A241B&title_color=5FED83&icon_color=0FBF3E&text_color=CFF7DC">
-  </a>
--->
-
-Pinned work lives on my profile —
-**[browse all repositories →](https://github.com/aryautkarsh7?tab=repositories)**
-
-</div>
-
-<br>
-
-<!-- ────────────────────────── CONNECT ─────────────────────────── -->
-
-<div align="center">
-
-
-<!-- ─────────────────────────── FOOTER ─────────────────────────── -->
-
-<img alt="Keep building, keep learning, keep creating — Arya Utkarsh" width="100%"
-  src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=160&color=0:F472B6,100:DB2777&text=KEEP%20BUILDING&fontColor=ffffff&fontSize=34&fontAlignY=70&desc=ARYA%20UTKARSH&descAlignY=88&descSize=14&v=1">
+Stack
+<div align="center"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,python,cpp,c,js,ts,html,css&theme=dark&perline=8"> <img alt="Languages" src="https://skillicons.dev/icons?i=java,python,cpp,c,js,ts,html,css&theme=light&perline=8"> </picture> <br> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,mongodb,mysql,docker,aws&theme=dark&perline=8"> <img alt="Frameworks, databases and cloud" src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,mongodb,mysql,docker,aws&theme=light&perline=8"> </picture> <br> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=figma,git,github,vscode&theme=dark&perline=8"> <img alt="Tools" src="https://skillicons.dev/icons?i=figma,git,github,vscode&theme=light&perline=8"> </picture> </div> <br>
+Selected Work
+Project	What it is
+Doctar	Healthcare platform. Design, development and content across verticals
+CollegeAI	AI-powered college discovery app
+FLUX Card	Premium NFC smart card website
+MetroMind	AI-driven traffic optimisation research and design
+<div align="center"> <sub>More on my <a href="https://github.com/aryautkarsh7?tab=repositories">repositories</a> and <a href="https://aryaux-portfolio.vercel.app">portfolio</a></sub> </div> <br>
+Activity
+<div align="center"> <a href="https://github.com/aryautkarsh7"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=aryautkarsh7&show_icons=true&hide_border=true&bg_color=00000000&title_color=DB2777&icon_color=DB2777&text_color=9CA3AF&hide_title=true&v=1"> <img alt="GitHub stats" height="150" src="https://github-readme-stats.vercel.app/api?username=aryautkarsh7&show_icons=true&hide_border=true&bg_color=00000000&title_color=DB2777&icon_color=DB2777&text_color=4B5563&hide_title=true&v=1"> </picture> </a> &nbsp;&nbsp; <a href="https://github.com/aryautkarsh7"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=aryautkarsh7&layout=compact&hide_border=true&bg_color=00000000&title_color=DB2777&text_color=9CA3AF&hide_title=true&v=1"> <img alt="Top languages" height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aryautkarsh7&layout=compact&hide_border=true&bg_color=00000000&title_color=DB2777&text_color=4B5563&hide_title=true&v=1"> </picture> </a> </div> <br> <div align="center"> <sub>Code. Create. Learn. Repeat.</sub> </div>
